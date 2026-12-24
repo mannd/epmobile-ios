@@ -94,7 +94,7 @@ struct BmiCalculatorView: View {
                 }
                 CalculateButtonsView(calculate: calculate, clear: clear)
             }
-            .onChange(of: Observe(weight, height)) {
+            .onChange(of: Observe(weight, height, massUnit, heightUnit)) {
                 clearResult()
             }
     }
