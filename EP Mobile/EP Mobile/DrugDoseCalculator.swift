@@ -141,7 +141,7 @@ struct DrugDoseCalculator: View {
                 }
                 CalculateButtonsView(calculate: calculate, clear: clear)
             }
-            .onChange(of: Observe(sex, age, race, weight, concentrationUnit, massUnit)) {
+            .onChange(of: Observe(sex, age, race, weight, creatinine, concentrationUnit, massUnit)) {
                 clearResult()
             }
         .onAppear() {
